@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: springbase
+  namespace: springbase
+  labels:
+    app.kubernetes.io/name: springbase
+spec:
+  type: ClusterIP
+  selector:
+    app.kubernetes.io/name: springbase
+  ports:
+    - name: http
+      port: 80
+      targetPort: http

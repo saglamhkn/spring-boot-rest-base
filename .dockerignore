@@ -1,0 +1,12 @@
+.git
+.github
+.idea
+.vscode
+.devcontainer
+target
+*.iml
+.DS_Store
+k8s
+README.md
+LICENSE
+docs
